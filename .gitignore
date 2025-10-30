@@ -132,6 +132,9 @@ dmypy.json
 logs/
 *.log
 
+# FFmpeg binaries (too large for GitHub)
+assets/ffmpeg/bin/
+
 # IDE
 .vscode/
 .idea/
